@@ -1,0 +1,32 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Order</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="newstyle.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Order Confirmation</h1>
+        <h2 style="border:none;">Your Selections</h2>
+        
+        <ul id="selected-items-list" class="menu-list">
+            <!-- Items will be injected here by order.js -->
+        </ul>
+        
+        <div style="margin-top: 30px; border-top: 2px solid var(--gold-accent); padding-top: 20px;">
+            <h3 id="total-amount" style="font-family: 'Playfair Display'; color: var(--coffee-brown);">Total: ₹0.00</h3>
+        </div>
+
+        <div style="text-align: center; margin-top: 40px;">
+            <p style="font-size: 1.2rem; color: var(--gold-accent); font-weight: bold;">GREAT CHOICE !!</p>
+            <p style="margin-top: 10px;">THANK YOU FOR ORDERING :)</p>
+        </div>
+        
+        <button class="btn-primary" onclick="window.location.href='menu.html'">Back to Home</button>
+    </div>
+    <script src="order.js"></script>
+</body>
+</html>

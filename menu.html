@@ -1,0 +1,77 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caffè Velluto | Menu</title>
+    <!-- Links to the elegant fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="newstyle.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Menu della Casa</h1>
+        
+        <form id="menu-form">
+            <h2>🍰 Dolci (Cakes)</h2>
+            <ul class="menu-list">
+                <ul class="menu-list">
+                <li>
+        <span class="menu-item" data-ingredients="Flour, Sugar, Eggs, Cocoa, Dark Chocolate">Chocolate Truffle Cake</span>
+        <span class="price">₹250</span>
+        <input type="number" class="item-quantity" value="0" min="0" style="width: 50px; text-align: center; margin-right: 15px;">
+        <input type="checkbox" class="item-select" value="Chocolate Truffle Cake|250">
+                </li>
+            </ul>
+                <li>
+                    <span class="menu-item" data-ingredients="Flour, Sugar, Eggs, Cream Cheese, Strawberries">Strawberry Cheesecake</span>
+                    <span class="price">₹300</span>
+                     <input type="number" class="item-quantity" value="0" min="0" style="width: 50px; text-align: center; margin-right: 15px;">
+                    <input type="checkbox" class="item-select" value="Strawberry Cheesecake|300">
+                </li>
+                <li>
+                    <span class="menu-item" data-ingredients="Flour, Sugar, Eggs, Carrots, Cream Cheese, Walnuts">Carrot Cake</span>
+                    <span class="price">₹220</span>
+                     <input type="number" class="item-quantity" value="0" min="0" style="width: 50px; text-align: center; margin-right: 15px;">
+                    <input type="checkbox" class="item-select" value="Carrot Cake|220">
+                </li>
+            </ul>
+
+            <h2>🍝 Piatti (Mains)</h2>
+            <ul class="menu-list">
+                <li>
+                    <span class="menu-item" data-ingredients="Pasta, Tomatoes, Garlic, Basil, Olive Oil">Spaghetti Aglio e Olio</span>
+                    <span class="price">₹350</span>
+                     <input type="number" class="item-quantity" value="0" min="0" style="width: 50px; text-align: center; margin-right: 15px;">
+                    <input type="checkbox" class="item-select" value="Spaghetti Aglio e Olio|350">
+                </li>
+                <li>
+                    <span class="menu-item" data-ingredients="Arborio Rice, Mushrooms, Parmesan, Vegetable Broth">Mushroom Risotto</span>
+                    <span class="price">₹400</span>
+                     <input type="number" class="item-quantity" value="0" min="0" style="width: 50px; text-align: center; margin-right: 15px;">
+                    <input type="checkbox" class="item-select" value="Mushroom Risotto|400">
+                </li>
+                <li>
+                    <span class="menu-item" data-ingredients="Flour, Yeast, Tomato Sauce, Mozzarella, Basil">Margherita Pizza</span>
+                    <span class="price">₹320</span>
+                     <input type="number" class="item-quantity" value="0" min="0" style="width: 50px; text-align: center; margin-right: 15px;">
+                    <input type="checkbox" class="item-select" value="Margherita Pizza|320">
+                </li>
+            </ul>
+            
+            <!-- Updated to use btn-primary class -->
+            <button type="submit" class="btn-primary">Place Order</button>
+        </form>
+    </div>
+
+    <!-- Ingredient Modal (Modal classes are already correct) -->
+    <div id="ingredient-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3>Ingredients</h3>
+            <p id="modal-ingredients-text" style="font-style: italic; margin-top: 15px; color: #555;"></p>
+        </div>
+    </div>
+    <script src="menu-script.js"></script>
+</body>
+</html>
